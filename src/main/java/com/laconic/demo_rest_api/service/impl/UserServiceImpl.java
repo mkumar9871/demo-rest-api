@@ -33,7 +33,6 @@ public class UserServiceImpl implements UserService {
                 .username(userDto.getUsername())
                 .email(userDto.getEmail())
                 .passwordHash(userDto.getPasswordHash())
-                .active(userDto.getActive() != null ? userDto.getActive() : true)
                 .build();
         return userRepository.save(user);
     }
@@ -45,7 +44,6 @@ public class UserServiceImpl implements UserService {
         if (userDto.getUsername() != null) user.setUsername(userDto.getUsername());
         if (userDto.getEmail() != null) user.setEmail(userDto.getEmail());
         if (userDto.getPasswordHash() != null) user.setPasswordHash(userDto.getPasswordHash());
-        if (userDto.getActive() != null) user.setActive(userDto.getActive());
         
         return userRepository.save(user);
     }
