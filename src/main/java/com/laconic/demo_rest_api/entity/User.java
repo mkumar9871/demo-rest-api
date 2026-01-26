@@ -8,6 +8,7 @@ import lombok.*;
 @Getter
 @Setter
 @Builder
+@Table(name = "_users")
 @NoArgsConstructor
 @AllArgsConstructor
 public class User {
